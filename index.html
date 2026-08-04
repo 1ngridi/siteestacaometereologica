@@ -1,52 +1,39 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
-    <link rel="stylesheet" href="style.css">
-    <meta name="author" content="Ingridi Ribeiro da Silva">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Estação Metereológica</title>
+    <title>Estação Meteorológica</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <header>
-        <h1>Estação Metereológica</h1>
 
-        <nav>
-            <input type="checkbox" id="toggle_btn">
-            <label for="toggle_btn">&#8801;</label>
-            <ul>
-                <li>
-                    <a href="#">Início</a>
-                </li>
+    <div class="card">
+        <h2>Estação Meteorológica</h2>
+        
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Digite o nome da cidade...">
+            <button id="search-btn">Buscar</button>
+        </div>
 
-                <li>
-                    <a href="#">Estação</a>
-                </li>
+        <div class="weather-info" id="weather-info">
+            <h3 id="city-name">--</h3>
+            <p class="temp" id="temperature">-- °C</p>
+            <p class="desc" id="description">Aguardando busca...</p>
+            
+            <div class="details">
+                <div>
+                    <span>Umidade</span>
+                    <strong id="humidity">--%</strong>
+                </div>
+                <div>
+                    <span>Vento</span>
+                    <strong id="wind">-- km/h</strong>
+                </div>
+            </div>
+        </div>
+    </div>
 
-                <li>
-                    <a href="#">Galeria</a>
-                </li>
-
-                <li>
-                    <a href="#">Sobre</a>
-                </li>
-            </ul>
-        </nav>
-
-    </header>
-
-    <main>
-        <section id="inicio">
-            <h2>Previsão do Tempo - (SIMEPAR)</h2>
-
-            <iframe src="https://www.youtube.com" frameborder="0">>/
-                iframe>
-        </section>
-    </main>
-
-    <footer></footer>
+    <script src="script.js"></script>
 </body>
-
 </html>
